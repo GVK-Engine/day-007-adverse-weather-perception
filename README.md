@@ -1,4 +1,4 @@
-# Day 7: Adverse Weather LiDAR Perception Analysis
+# Adverse Weather LiDAR Perception Analysis
 
 **Vamshikrishna Gadde | MS Robotics and Autonomous Systems, ASU, Dec 2026**
 
@@ -157,15 +157,15 @@ It does not. Fog does.
 ## Connection to the Series
 
 ```
-Day 2: Cameras fail beyond 35m in clear weather
-Day 7: LiDAR survives all rain, fails below 75m fog visibility
+Stereo depth: Cameras fail beyond 35m in clear weather
+Adverse weather: LiDAR survives all rain, fails below 75m fog visibility
 
 Camera failure mode:  range-dependent in clear weather
 LiDAR failure mode:   extreme fog only
 
 They fail in completely different conditions.
 Fusing them covers both failure modes.
-Day 8 builds that fusion pipeline.
+Depth completion builds that fusion pipeline.
 ```
 
 ---
